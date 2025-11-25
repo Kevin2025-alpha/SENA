@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎄 Despedida Navideña SENA 2025 🎄</title>
+    <link rel="stylesheet" href="static/css/styles.css">
+</head>
+<body class="has-welcome-screen">
+
+    <div class="welcome-screen" id="welcomeScreen" aria-hidden="false">
+        <div class="welcome-card">
+            <p class="welcome-subtitle">¡Bienvenido a la celebración!</p>
+            <h2 class="welcome-title">Despedida Navideña SENA 2025</h2>
+            <p class="welcome-text">Haz clic para descubrir nuestro mensaje</p>
+            <button class="primary-btn welcome-btn" id="enterCelebration">Haz clic aquí</button>
+        </div>
+    </div>
+
+    <div id="mainContent" class="main-content" hidden aria-hidden="true">
+
+    <div class="snowflakes" id="snowflakes"></div>
+    <div class="christmas-lights" id="christmasLights"></div>
+    <div class="floating-gifts" id="floatingGifts"></div>
+
+    <div class="music-control" aria-live="polite">
+        <button class="music-btn" id="musicToggle" aria-label="Activar o pausar música navideña">🔇</button>
+        <audio id="christmasMusic" loop>
+            <source src="static/christmas-holiday-438466.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+    
+    <div class="container">
+        <header class="header">
+            <div class="logo-container">
+                <img src="https://www.sena.edu.co/es-co/Paginas/logo-sena.png" alt="Logo SENA" class="sena-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <div class="logo-fallback" style="display:none;">
+                    <div class="sena-logo-text">SENA</div>
+                </div>
+            </div>
+            <h1 class="title">🎄 ¡Feliz Navidad SENA! 🎄</h1>
+            <h2 class="subtitle">Despedida de Aprendices e Instructores</h2>
+            <div class="countdown" id="countdown">
+                <div class="countdown-item">
+                    <span class="countdown-number" id="days">00</span>
+                    <span class="countdown-label">Días</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="hours">00</span>
+                    <span class="countdown-label">Horas</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="minutes">00</span>
+                    <span class="countdown-label">Minutos</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="seconds">00</span>
+                    <span class="countdown-label">Segundos</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Sección de Mensajes -->
+        <section class="messages-section">
+            <h2 class="section-title">Nuestros Mensajes Navideños</h2>
+            <div class="cards-container">
+                <div class="card card-instructores">
+                    <div class="card-icon">👨‍🏫</div>
+                    <div class="card-header">
+                        <h3>Para Nuestros Instructores</h3>
+                    </div>
+                    <div class="card-body">
+                        <p class="message">
+                            Con profundo respeto y admiración, les agradecemos por su dedicación, paciencia 
+                            y compromiso en nuestra formación. Ustedes no solo nos enseñaron competencias, 
+                            sino que inspiraron nuestro crecimiento personal.<br><br>
+                            <strong>¡Que esta Navidad les traiga la alegría que merecen!</strong>
+                        </p>
+                        <div class="signature">Aprendices Agradecidos SENA</div>
+                    </div>
+                </div>
+
+                <div class="card card-aprendices">
+                    <div class="card-icon">👨‍🎓</div>
+                    <div class="card-header">
+                        <h3>Para Nuestros Aprendices</h3>
+                    </div>
+                    <div class="card-body">
+                        <p class="message">
+                            Ha sido un honor acompañarlos en este camino de aprendizaje. Su dedicación, 
+                            curiosidad y esfuerzo nos han inspirado día a día. Llevan consigo las herramientas 
+                            para escribir historias de éxito en el futuro.<br><br>
+                            <strong>¡Adelante, el mundo los espera!</strong>
+                        </p>
+                        <div class="signature">Instructores Orgullosos SENA</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-section">
+            <h2 class="section-title">Momentos que nos Unieron</h2>
+            <div class="gallery">
+                <div class="gallery-item bg1" data-description="Sesiones llenas de retos, trabajo en equipo y muchas ganas de aprender.">
+                    <div class="overlay">
+                        <h4>Aprendizaje</h4>
+                        <p>Laboratorios, proyectos y retos compartidos.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item bg2" data-description="Creamos una familia SENA que acompaña, inspira y motiva.">
+                    <div class="overlay">
+                        <h4>Comunidad</h4>
+                        <p>Estamos juntos dentro y fuera del aula.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item bg3" data-description="Celebramos cada logro con orgullo, desde el primer día hasta la certificación.">
+                    <div class="overlay">
+                        <h4>Celebremos</h4>
+                        <p>Graduaciones, ferias y triunfos personales.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item bg4" data-description="Ideas brillantes que nacieron con un boceto y hoy impactan nuestras comunidades.">
+                    <div class="overlay">
+                        <h4>Risas </h4>
+                        <p>, creatividad sin límite.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="interactive-section" aria-labelledby="participa-title">
+            <h2 class="section-title" id="participa-title">Haz la Celebración Dinámica</h2>
+            <div class="interactive-grid">
+                <article class="interactive-card wish-card">
+                    <div class="card-header">
+                        <h3>Comparte tu deseo ✨</h3>
+                    </div>
+                    <form id="wishForm" class="wish-form">
+                        <label for="wishName">Tu nombre</label>
+                        <input type="text" id="wishName" name="wishName" placeholder="Ej. Laura R." required>
+                        <label for="wishMessage">Mensaje para la comunidad</label>
+                        <textarea id="wishMessage" name="wishMessage" rows="3" placeholder="Escribe un deseo para el 2026" required></textarea>
+                        <button type="submit" class="primary-btn">Enviar deseo</button>
+                    </form>
+                    <ul class="wish-list" id="wishList" aria-live="polite"></ul>
+                </article>
+
+                <article class="interactive-card roulette-card">
+                    <div class="card-header">
+                        <h3>Ruleta de Gratitud 🎁</h3>
+                    </div>
+                    <p class="roulette-text" id="rouletteMessage">Gira la ruleta y descubre una acción de agradecimiento al azar.</p>
+                    <button class="secondary-btn" id="rouletteBtn">Girar ahora</button>
+                    <ul class="roulette-history" id="rouletteHistory" aria-live="polite"></ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección de Deseos Navideños -->
+        <section class="wishes-section">
+            <h2 class="section-title">Nuestros Deseos para el 2026</h2>
+            <div class="wishes-container">
+                <div class="wish-item">
+                    <span class="wish-icon">🌟</span>
+                    <p>Salud y bienestar para todos</p>
+                </div>
+                <div class="wish-item">
+                    <span class="wish-icon">💼</span>
+                    <p>Oportunidades laborales exitosas</p>
+                </div>
+                <div class="wish-item">
+                    <span class="wish-icon">❤️</span>
+                    <p>Familias llenas de amor</p>
+                </div>
+                <div class="wish-item">
+                    <span class="wish-icon">🚀</span>
+                    <p>Metas alcanzadas y superadas</p>
+                </div>
+            </div>
+        </section>
+
+    
+        <div class="footer">
+            <p class="footer-text">✨ Que esta Navidad traiga paz, amor y felicidad a todos ✨</p>
+            <div class="decorations">
+                <span class="deco-item">🎄</span>
+                <span class="deco-item">🎁</span>
+                <span class="deco-item">🌟</span>
+                <span class="deco-item">🎅</span>
+                <span class="deco-item">⛄</span>
+                <span class="deco-item">🔔</span>
+            </div>
+            <p class="footer-date">SENA - Centro de Formación Profesional | Diciembre 2025</p>
+        </div>
+    </div>
+
+    <div class="modal" id="galleryModal" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal" aria-label="Cerrar detalle">×</button>
+            <h3 id="modalTitle"></h3>
+            <p id="modalDescription"></p>
+        </div>
+    </div>
+    </div>
+    
+    <script src="static/js/style.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+mi_proyecto/
+├─ app.py
+├─ templates/
+│  └─ index.html
+└─ static/
+   ├─ css/
+   │  └─ styles.css
+   ├─ js/
+   │  └─ main.js
+   └─ img/
+      └─ logo.png
